@@ -6,8 +6,6 @@ import Typography from '@mui/material/Typography'
 import Button from '@mui/material/Button'
 import Stack from '@mui/material/Stack'
 import Card from '@mui/material/Card'
-import CardContent from '@mui/material/CardContent'
-import Avatar from '@mui/material/Avatar'
 import { Link as RouterLink } from 'react-router-dom'
 import CarouselLogos from "./CarouselLogos";
 
@@ -362,13 +360,14 @@ export default function Homepage() {
         <Box sx={{ mb: 2 }}>
           {React.cloneElement(svc.icon, { sx: { fontSize: 50, color: '#ff5600' } })}
         </Box>
-        <Typography variant="h6" fontWeight={800} sx={{ mb: 1.5, textAlign: 'center' }}>
+        <Typography variant="h6" fontWeight={800} sx={{ mb: 3.5, textAlign: 'center' }}>
           {svc.title}
         </Typography>
         <Typography 
           variant="body2" 
           color="text.secondary"
-          sx={{ textAlign: 'justify', textJustify: 'inter-word', hyphens: 'auto', px: 2 }}
+         
+          sx={{ textAlign: 'justify', textJustify: 'inter-word', hyphens: 'auto', px: 4, xs:8, md:8 }}
         >
           {svc.desc}
         </Typography>
@@ -451,7 +450,7 @@ export default function Homepage() {
       <CarouselLogos />
 
       <div>
-        {/* Section équipe commentée */}
+       
       </div>
 
       {/* ===== Join Us ===== */}

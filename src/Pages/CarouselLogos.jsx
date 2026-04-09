@@ -6,10 +6,12 @@ import Container from "@mui/material/Container";
 import logo1 from "../assets/logos/logo1.png";
 import logo2 from "../assets/logos/logo2.png";
 import logo3 from "../assets/logos/logo3.png";
-import logo4 from "../assets/logos/logo4.png";
+// import logo4 from "../assets/logos/logo4.png";
+import logo5 from "../assets/logos/Triple C.png";
+import logo6 from "../assets/logos/Akademix_icon.png";
 
 
-const logos = [logo1, logo2, logo3, logo4];
+const logos = [logo1, logo2, logo3, logo5, logo6 ];
 
 export default function CarouselLogos() {
   return (

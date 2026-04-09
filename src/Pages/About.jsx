@@ -265,7 +265,7 @@ const AboutPage = () => {
       {/* Call to Action Section */}
       <Box
         sx={{
-          py: { xs: 10, md: 15 },
+          py: { xs: 12, md: 15 },
           textAlign: 'center',
           color: 'white',
           backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url(${visionImg})`,
