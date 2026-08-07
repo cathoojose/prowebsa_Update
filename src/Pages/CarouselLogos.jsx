@@ -9,9 +9,11 @@ import logo3 from "../assets/logos/logo3.png";
 // import logo4 from "../assets/logos/logo4.png";
 import logo5 from "../assets/logos/Triple C.png";
 import logo6 from "../assets/logos/Akademix_icon.png";
+import logo7 from "../assets/logos/miceva.jpeg";
+import logo8 from "../assets/logos/cmp.png";
+import logo9 from "../assets/logos/gracelogo.png";
 
-
-const logos = [logo1, logo2, logo3, logo5, logo6 ];
+const logos = [logo1, logo2, logo3, logo5, logo6, logo7, logo8, logo9];
 
 export default function CarouselLogos() {
   return (

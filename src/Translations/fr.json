@@ -254,210 +254,247 @@
     "form_message": "Message",
     "form_submit": "Envoyer"
   },
-  "portfolio": {
-    "hero": {
-      "category": "PORTFOLIO PROFESSIONNEL",
-      "title": "Nos Réalisations",
-      "subtitle": "Découvrez une sélection de nos projets web, mobiles et design réalisés",
-      "webButton": "Projets Web",
-      "mobileButton": "Applications Mobile"
-    },
-    "filters": {
-      "selectedProjects": "Projets Sélectionnés",
-      "updated": "projet(s) disponible(s) · Dernière mise à jour : {{year}}",
-      "categories": {
-        "all": "Tous",
-        "web": "Web",
-        "mobile": "Mobile",
-        "design": "Design",
-        "template": "Templates",
-        "resources": "Ressources"
-      }
-    },
-    "emptyState": {
-      "title": "Aucun projet trouvé",
-      "message": "Sélectionnez une autre catégorie pour voir les projets disponibles",
-      "button": "Voir tous les projets"
-    },
-    "projectCard": {
-      "viewProject": "Voir le projet",
-      "viewDemo": "Voir la démo",
-      "videoAvailable": "Vidéo démo",
-      "technologies": "Technologies",
-      "features": "Fonctionnalités",
-      "more": "+{{count}}",
-      "rating": "{{rating}}",
-      "views": "{{count}} vues",
-      "viewsLabel": "vues",
-      "details": "Détails",
-      "download": "Télécharger",
-      "pdf": "PDF",
-      "platforms": {
-        "web": "Site Web",
-        "android": "Android",
-        "ios": "iOS"
-      }
-    },
-    "faqSection": {
-      "category": "FAQ",
-      "title": "Questions Fréquentes",
-      "subtitle": "Trouvez rapidement des réponses à vos questions sur nos services et processus"
-    },
-    "contactSection": {
-      "title": "Intéressé par notre travail ?",
-      "subtitle": "Discutons de votre projet et voyons comment je peux vous aider à concrétiser vos idées"
-    },
-    "projectTypes": {
+ "portfolio": {
+  "hero": {
+    "category": "PORTFOLIO PROFESSIONNEL",
+    "title": "Nos Réalisations",
+    "subtitle": "Découvrez une sélection de nos projets web, mobiles et design réalisés",
+    "webButton": "Projets Web",
+    "mobileButton": "Applications Mobile"
+  },
+  "filters": {
+    "selectedProjects": "Projets Sélectionnés",
+    "updated": "projet(s) disponible(s) · Dernière mise à jour : {{year}}",
+    "categories": {
+      "all": "Tous",
+      "web": "Web",
+      "mobile": "Mobile",
+      "design": "Design",
+      "template": "Templates",
+      "resources": "Ressources"
+    }
+  },
+  "emptyState": {
+    "title": "Aucun projet trouvé",
+    "message": "Sélectionnez une autre catégorie pour voir les projets disponibles",
+    "button": "Voir tous les projets"
+  },
+  "projectCard": {
+    "viewProject": "Voir le projet",
+    "viewDemo": "Voir la démo",
+    "videoAvailable": "Vidéo démo",
+    "technologies": "Technologies",
+    "features": "Fonctionnalités",
+    "more": "+{{count}}",
+    "rating": "{{rating}}",
+    "views": "{{count}} vues",
+    "viewsLabel": "vues",
+    "details": "Détails",
+    "download": "Télécharger",
+    "pdf": "PDF",
+    "platforms": {
       "web": "Site Web",
-      "mobile": "Application",
-      "design": "Design Graphique",
-      "template": "Template",
-      "resource": "Ressource PDF"
+      "android": "Android",
+      "ios": "iOS"
+    }
+  },
+  "faqSection": {
+    "category": "FAQ",
+    "title": "Questions Fréquentes",
+    "subtitle": "Trouvez rapidement des réponses à vos questions sur nos services et processus"
+  },
+  "contactSection": {
+    "title": "Intéressé par notre travail ?",
+    "subtitle": "Discutons de votre projet et voyons comment je peux vous aider à concrétiser vos idées"
+  },
+  "projectTypes": {
+    "web": "Site Web",
+    "mobile": "Application",
+    "design": "Design Graphique",
+    "template": "Template",
+    "resource": "Ressource PDF"
+  },
+  "featured": "EN VEDETTE",
+  "resources": [
+    {
+      "id": "cyber-security-awareness",
+      "title": "SÉANCE DE SENSIBILISATION FACE AUX CYBERATTAQUES",
+      "desc": "Guide complet sur les bonnes pratiques de sécurité informatique et comment se protéger contre les cyberattaques. Ce document essentiel vous aidera à comprendre les risques et à adopter les mesures de protection appropriées.",
+      "fileName": "Séance de Sensibilisation face aux Cyber attaques.pdf",
+      "fileUrl": "/Séance de Sensibilisation face aux Cyber attaques.pdf",
+      "tech": ["Sécurité informatique", "Cyberattaques", "Bonnes pratiques"]
+    }
+  ],
+  "designProjects": [
+    {
+      "title": "Menu Restaurant 3C",
+      "desc": "Conception professionnelle de menu de restaurant avec une mise en page moderne et élégante, soigneusement pensée pour améliorer l'attrait visuel et la lisibilité. Le design graphique intègre une sélection harmonieuse de typographies, de couleurs et d'éléments visuels, optimisés pour présenter clairement les plats, renforcer l'identité du restaurant et créer une expérience culinaire accueillante et engageante."
     },
-    "featured": "EN VEDETTE",
-    "resources": [
-      {
-        "id": "cyber-security-awareness",
-        "title": "SÉANCE DE SENSIBILISATION FACE AUX CYBERATTAQUES",
-        "desc": "Guide complet sur les bonnes pratiques de sécurité informatique et comment se protéger contre les cyberattaques. Ce document essentiel vous aidera à comprendre les risques et à adopter les mesures de protection appropriées.",
-        "fileName": "Séance de Sensibilisation face aux Cyber attaques.pdf",
-        "fileUrl": "/Séance de Sensibilisation face aux Cyber attaques.pdf",
-        "tech": ["Sécurité informatique", "Cyberattaques", "Bonnes pratiques"]
-      }
-    ],
-    "designProjects": [
-      {
-        "title": " Menu Restaurant 3C",
-        "desc": "Conception professionnelle de menu de restaurant avec une mise en page moderne et élégante, soigneusement pensée pour améliorer l'attrait visuel et la lisibilité. Le design graphique intègre une sélection harmonieuse de typographies, de couleurs et d'éléments visuels, optimisés pour présenter clairement les plats, renforcer l'identité du restaurant et créer une expérience culinaire accueillante et engageante."
-      },
-      {
-        "title": "Magazine Layout Design",
-        "desc": "Conception de magazine avec une mise en page élégante, cohérente et professionnelle, conçue pour offrir une expérience de lecture agréable et immersive. La structure visuelle est pensée pour faciliter la compréhension du contenu tout en mettant en valeur les informations essentielles. Chaque page est soigneusement équilibrée entre textes, images et espaces blancs, créant une hiérarchie visuelle qui guide naturellement l'œil du lecteur. Que ce soit pour un magazine lifestyle, culturel, corporatif ou spécialisé, cette approche de design éditorial garantit une communication visuelle impactante et mémorable, fidèle à l'esprit et aux valeurs de la publication."
-      }
-    ],
-    "projectPopup": {
-      "title": "Détails du projet",
-      "noImage": "Aucune image disponible pour ce projet.",
-      "noDescription": "Ceci est la description du projet.",
-      "technologies": "Technologies",
-      "features": "Fonctionnalités",
-      "visitWebsite": "Visiter le site",
-      "playStore": "Play Store",
-      "appStore": "App Store",
-      "viewLiveDemo": "Voir la démo en direct",
-      "videoNotSupported": "Votre navigateur ne supporte pas la lecture de vidéos.",
-      "noLink": "Lien non disponible",
-      "designNote": "Projet de design graphique - Aucun lien disponible"
+    {
+      "title": "Magazine Layout Design",
+      "desc": "Conception de magazine avec une mise en page élégante, cohérente et professionnelle, conçue pour offrir une expérience de lecture agréable et immersive. La structure visuelle est pensée pour faciliter la compréhension du contenu tout en mettant en valeur les informations essentielles. Chaque page est soigneusement équilibrée entre textes, images et espaces blancs, créant une hiérarchie visuelle qui guide naturellement l'œil du lecteur. Que ce soit pour un magazine lifestyle, culturel, corporatif ou spécialisé, cette approche de design éditorial garantit une communication visuelle impactante et mémorable, fidèle à l'esprit et aux valeurs de la publication."
+    }
+  ],
+  "projectPopup": {
+    "title": "Détails du projet",
+    "noImage": "Aucune image disponible pour ce projet.",
+    "noDescription": "Ceci est la description du projet.",
+    "technologies": "Technologies",
+    "features": "Fonctionnalités",
+    "visitWebsite": "Visiter le site",
+    "playStore": "Play Store",
+    "appStore": "App Store",
+    "viewLiveDemo": "Voir la démo en direct",
+    "videoNotSupported": "Votre navigateur ne supporte pas la lecture de vidéos.",
+    "noLink": "Lien non disponible",
+    "designNote": "Projet de design graphique - Aucun lien disponible"
+  },
+  "portfolioItems": [
+    {
+      "id": "uespoir-web",
+      "title": "Université Espoir de Calvary Chapel",
+      "desc": "L'Université Espoir de Calvary Chapel est une institution académique chrétienne dédiée à l'excellence éducative et à la formation de leaders transformateurs en Haïti. Le site web institutionnel présente l'offre académique complète de l'université, incluant les programmes d'études, les facultés, les ressources pédagogiques et les services aux étudiants. La plateforme facilite l'accès aux informations sur les admissions, les inscriptions en ligne, le calendrier académique, les événements universitaires et les actualités du campus. Conçu avec une interface moderne et intuitive, le site reflète les valeurs chrétiennes de l'institution tout en offrant une expérience utilisateur professionnelle adaptée aux étudiants, parents, enseignants et partenaires académiques.",
+      "tech": ["React", "Node.js"]
     },
-    "portfolioItems": [
-      {
-        "title": "Université Espoir de Calvary Chapel",
-        "desc": "L'Université Espoir de Calvary Chapel  est une institution académique chrétienne dédiée à l'excellence éducative et à la formation de leaders transformateurs en Haïti. Le site web institutionnel présente l'offre académique complète de l'université, incluant les programmes d'études, les facultés, les ressources pédagogiques et les services aux étudiants. La plateforme facilite l'accès aux informations sur les admissions, les inscriptions en ligne, le calendrier académique, les événements universitaires et les actualités du campus. Conçu avec une interface moderne et intuitive, le site reflète les valeurs chrétiennes de l'institution tout en offrant une expérience utilisateur professionnelle adaptée aux étudiants, parents, enseignants et partenaires académiques."
-      },
-      {
-        "title": "Lapawoli",
-        "desc": "Lapawoli est une série d'études bibliques basées sur des vidéos, créée par le Pasteur Fenel et son équipe, conçue pour explorer la Bible livre par livre, chapitre par chapitre et verset par verset. Cette approche systématique et approfondie permet aux croyants de tous niveaux de grandir dans leur compréhension des Écritures, en offrant des enseignements clairs, fidèles et accessibles. Chaque vidéo est soigneusement préparée pour révéler le contexte historique, la signification théologique et l'application pratique de la Parole de Dieu dans la vie quotidienne."
-      },
-      {
-        "title": "La Parole Qui Change",
-        "desc": "La Parole Qui Change est une étude systématique de la Bible qui guide les utilisateurs à travers un parcours complet des Écritures, de la Genèse à l'Apocalypse. Cette application unique associe la lecture biblique en français (version Louis Segond) à des commentaires audio détaillés en créole haïtien, rendant la Parole de Dieu profondément accessible et pertinente pour les communautés francophones et créolophones. Chaque passage biblique est expliqué avec clarté et profondeur, mettant en lumière les vérités spirituelles, les promesses divines et les enseignements pratiques qui transforment les vies."
-      }
-    ],
-    "portfolioItemsMobile": [
-      {
-        "title": "Akademix",
-        "desc": "Akademix est une plateforme éducative d'apprentissage qui propose des cours vidéo organisés par catégories et sujets, avec un contenu diffusé depuis des playlists YouTube. Les utilisateurs peuvent regarder des vidéos pédagogiques, passer des quiz après chaque leçon pour tester leurs connaissances et suivre leur progression d'apprentissage incluant les vidéos terminées, scores aux quiz et temps de visionnage. L'application supporte plusieurs langues (Français, Créole Haïtien, Anglais, Espagnol) et inclut un panel d'administration pour gérer les cours, sujets et utilisateurs. Les utilisateurs peuvent accéder à leur tableau de bord d'apprentissage personnalisé pour voir les cours en cours et terminés, en faisant un système complet de gestion de l'apprentissage mobile pour du contenu éducatif structuré.",
-        "role": "Application Mobile"
-      },
-      {
-        "title": "Lapawoli App",
-        "desc": "Lapawoli est une série d'études bibliques basées sur des vidéos, créée par le Pasteur Fenel et son équipe, conçue pour explorer la Bible livre par livre, chapitre par chapitre et verset par verset. Cette approche systématique et approfondie permet aux croyants de tous niveaux de grandir dans leur compréhension des Écritures, en offrant des enseignements clairs, fidèles et accessibles. Chaque vidéo est soigneusement préparée pour révéler le contexte historique, la signification théologique et l'application pratique de la Parole de Dieu dans la vie quotidienne.",
-        "role": "Application Mobile"
-      },
-      {
-        "title": "La Parole Qui Change",
-        "desc": "La Parole Qui Change est une étude systématique de la Bible qui guide les utilisateurs à travers un parcours complet des Écritures, de la Genèse à l'Apocalypse. Cette application unique associe la lecture biblique en français (version Louis Segond) à des commentaires audio détaillés en créole haïtien, rendant la Parole de Dieu profondément accessible et pertinente pour les communautés francophones et créolophones. Chaque passage biblique est expliqué avec clarté et profondeur, mettant en lumière les vérités spirituelles, les promesses divines et les enseignements pratiques qui transforment les vies.",
-        "role": "Application Mobile"
-      }
-    ],
-    "templates": [
-      {
-        "id": "template-1",
-        "title": "Application Église Connectée",
-        "description": "Site vitrine chrétien moderne et inspirant, dédié à la diffusion de la Parole de Dieu et au renforcement de la foi des visiteurs. La plateforme propose un verset biblique du jour soigneusement sélectionné, des méditations approfondies basées sur les Écritures, ainsi que des messages d’encouragement destinés à édifier, consoler et inspirer. Le site met également en avant des ressources spirituelles, des articles thématiques, des enseignements et des contenus interactifs permettant aux croyants de grandir dans leur relation avec Dieu. Conçu avec une interface claire et accessible, il offre un espace en ligne propice à la réflexion, à la prière et au partage des valeurs chrétiennes.",
-        "thumbnail": "/assets/sitevideo.png",
-        "videoDemo": "/templates/La_Parole_Qui_change_site.mp4",
-        "features": [
-          "Verset biblique du jour",
-          "Messages et méditations spirituelles",
-          "Lecture biblique par thème",
-          "Design apaisant et inspirant"
-        ],
-        "tech": ["React", "Node.js", "Material-UI", "Bible API"],
-        "demoUrl": "https://demo.prowebsa.com/la-parole-qui-change",
-        "available": true
-      },
-      {
-        "id": "template-2",
-        "title": "Application Institutionnelle",
-        "description": "Application mobile moderne et polyvalente conçue comme un modèle professionnel adaptable à différents secteurs tels que l’éducation, la santé, les organisations et les entreprises. Elle permet de diffuser des informations importantes, publier des annonces, gérer un calendrier d’activités, présenter des services et maintenir une communication directe avec les utilisateurs. Le système intègre également des notifications en temps réel, un espace communautaire d’échanges, ainsi que des fonctionnalités interactives facilitant l’engagement et l’accès rapide aux ressources utiles. Ce template constitue une solution digitale flexible et évolutive, idéale pour toute institution souhaitant améliorer sa visibilité et la relation avec son public.",
-        "thumbnail": "/assets/sitevideo1.png",
-        "videoDemo": "/templates/Uespoir.mp4",
-        "features": [
-          "Diffusion d’informations et actualités en temps réel",
-          "Gestion des annonces et du calendrier d’événements",
-          "Système de notifications push personnalisées",
-          "Espace de communication et d’interaction avec les utilisateurs",
-          "Présentation des services et ressources institutionnelles",
-          "Interface responsive adaptée mobile et tablette"
-        ],
-        "tech": ["React Native", "Firebase", "Stripe", "Video Streaming API"],
-        "demoUrl": "https://demo.prowebsa.com/uespoir",
-        "available": true
-      }
-    ],
-    "categories": [
-      "Popular",
-      "Web design",
-      "Graphic design",
-      "SEO",
-      "Training",
-      "Marketing",
-      "Consultation",
-      "Network"
-    ],
-    "insights": [
-      {
-        "name": "Alexandra M.",
-        "quote": "Je commence toujours par cartographier les vulnérabilités possibles avant d'écrire une seule ligne de code."
-      },
-      {
-        "name": "James R.",
-        "quote": "Je préfère React et Next.js pour les applications web : rendu rapide, composants réutilisables et expérience fluide."
-      },
-      {
-        "name": "Kevin T.",
-        "quote": "Une bonne interface utilisateur est invisible. Les utilisateurs doivent ressentir le flux sans y penser."
-      },
-      {
-        "name": "Maya L.",
-        "quote": "La cybersécurité n'est pas une configuration ponctuelle. C'est une culture de surveillance et d'adaptation constantes."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Quels services proposez-vous ?",
-        "a": "Nous proposons du développement web, marketing, cybersécurité, réseaux, analytique, consultation, et plus."
-      },
-      {
-        "q": "Comment puis-je commencer ?",
-        "a": "Contactez-nous avec les détails de votre projet et nous vous guiderons à travers les prochaines étapes."
-      },
-      {
-        "q": "Combien coûtera mon projet ?",
-        "a": "Le prix dépend de la portée et du calendrier. Nous fournissons un devis personnalisé après avoir compris vos besoins."
-      }
-    ]
+    {
+      "id": "lapawoli-web",
+      "title": "Lapawoli",
+      "desc": "Lapawoli est une série d'études bibliques basées sur des vidéos, créée par le Pasteur Fenel et son équipe, conçue pour explorer la Bible livre par livre, chapitre par chapitre et verset par verset. Cette approche systématique et approfondie permet aux croyants de tous niveaux de grandir dans leur compréhension des Écritures, en offrant des enseignements clairs, fidèles et accessibles. Chaque vidéo est soigneusement préparée pour révéler le contexte historique, la signification théologique et l'application pratique de la Parole de Dieu dans la vie quotidienne.",
+      "tech": ["React Native", "Node.js", "Video API"]
+    },
+    {
+      "id": "lpqc-web",
+      "title": "La Parole Qui Change",
+      "desc": "La Parole Qui Change est une étude systématique de la Bible qui guide les utilisateurs à travers un parcours complet des Écritures, de la Genèse à l'Apocalypse. Cette application unique associe la lecture biblique en français (version Louis Segond) à des commentaires audio détaillés en créole haïtien, rendant la Parole de Dieu profondément accessible et pertinente pour les communautés francophones et créolophones. Chaque passage biblique est expliqué avec clarté et profondeur, mettant en lumière les vérités spirituelles, les promesses divines et les enseignements pratiques qui transforment les vies.",
+      "tech": ["React", "Node.js", "Audio API"]
+    },
+    {
+      "id": "miceva-web",
+      "title": "MICEVA ",
+      "desc": "Fondée en 1978 à Puits-Salé, MICEVA est une mission chrétienne dédiée à la proclamation de l'Évangile, à la formation de disciples et à l'envoi d'ouvriers pour le Royaume de Dieu. Après avoir traversé des défis et des saisons de croissance, MICEVA demeure fidèle à son appel : former des serviteurs, édifier des familles, transformer des communautés et glorifier Dieu dans toutes ses œuvres.",
+      "tech": ["React", "Node.js"]
+    },
+    {
+      "id": "graceinvite-web",
+      "title": "GraceInvite",
+      "desc": "GraceInvite est une plateforme chrétienne privée dédiée aux Haïtiens croyants qui recherchent une relation sérieuse menant au mariage. Ce n'est pas une application de rencontre occasionnelle, mais un espace conçu spécifiquement pour des relations intentionnelles. Pour maintenir l'intégrité de la communauté, l'accès se fait strictement sur invitation.",
+      "tech": ["React", "Node.js"]
+    },
+    {
+      "id": "cmp-web",
+      "title": "CMP - Centre Universitaire de Management et de Productivité",
+      "desc": "Fondé en 1985 comme projet, le Centre Universitaire de Management et de Productivité (CMP) est devenu une institution d'enseignement supérieur en 1997 et a été reconnu par le MENFP le 17 mars 2006. Géré par COGEFOSA, le CMP a pour mission de contribuer activement à améliorer les conditions de vie des Haïtiens et favoriser l'épanouissement et l'avancement personnel des professionnels formés.",
+      "tech": [ "React"]
+    }
+  ],
+  "portfolioItemsMobile": [
+    {
+      "id": "akademix-mobile",
+      "title": "Akademix",
+      "desc": "Akademix est une plateforme éducative d'apprentissage qui propose des cours vidéo organisés par catégories et sujets, avec un contenu diffusé depuis des playlists YouTube. Les utilisateurs peuvent regarder des vidéos pédagogiques, passer des quiz après chaque leçon pour tester leurs connaissances et suivre leur progression d'apprentissage incluant les vidéos terminées, scores aux quiz et temps de visionnage. L'application supporte plusieurs langues (Français, Créole Haïtien, Anglais, Espagnol) et inclut un panel d'administration pour gérer les cours, sujets et utilisateurs. Les utilisateurs peuvent accéder à leur tableau de bord d'apprentissage personnalisé pour voir les cours en cours et terminés, en faisant un système complet de gestion de l'apprentissage mobile pour du contenu éducatif structuré.",
+      "tech": ["React Native", "Node.js", "Expo"],
+      "role": "Application Mobile"
+    },
+    {
+      "id": "lapawoli-mobile",
+      "title": "Lapawoli App",
+      "desc": "Lapawoli est une série d'études bibliques basées sur des vidéos, créée par le Pasteur Fenel et son équipe, conçue pour explorer la Bible livre par livre, chapitre par chapitre et verset par verset. Cette approche systématique et approfondie permet aux croyants de tous niveaux de grandir dans leur compréhension des Écritures, en offrant des enseignements clairs, fidèles et accessibles. Chaque vidéo est soigneusement préparée pour révéler le contexte historique, la signification théologique et l'application pratique de la Parole de Dieu dans la vie quotidienne.",
+      "tech": ["React Native","Video API", "Expo"],
+      "role": "Application Mobile"
+    },
+    {
+      "id": "lpqc-mobile",
+      "title": "La Parole Qui Change",
+      "desc": "La Parole Qui Change est une étude systématique de la Bible qui guide les utilisateurs à travers un parcours complet des Écritures, de la Genèse à l'Apocalypse. Cette application unique associe la lecture biblique en français (version Louis Segond) à des commentaires audio détaillés en créole haïtien, rendant la Parole de Dieu profondément accessible et pertinente pour les communautés francophones et créolophones. Chaque passage biblique est expliqué avec clarté et profondeur, mettant en lumière les vérités spirituelles, les promesses divines et les enseignements pratiques qui transforment les vies.",
+      "tech": ["React Native", "Audio API"],
+      "role": "Application Mobile"
+    },
+    {
+      "id": "graceinvite-mobile",
+      "title": "GraceInvite",
+      "desc": "L'application mobile GraceInvite permet aux membres de la communauté chrétienne haïtienne de se connecter, d'interagir et de construire des relations sérieuses menant au mariage. L'accès est strictement sur invitation pour maintenir un environnement sûr et respectueux. L'application offre des fonctionnalités de messagerie privée, des profils détaillés, et des outils de mise en relation basés sur les valeurs et croyances partagées.",
+      "tech": ["React Native", "Expo"],
+      "role": "Application Mobile de Rencontre"
+    }
+  ],
+  "templates": [
+    {
+      "id": "template-1",
+      "title": "Application Église Connectée",
+      "description": "Site vitrine chrétien moderne et inspirant, dédié à la diffusion de la Parole de Dieu et au renforcement de la foi des visiteurs. La plateforme propose un verset biblique du jour soigneusement sélectionné, des méditations approfondies basées sur les Écritures, ainsi que des messages d'encouragement destinés à édifier, consoler et inspirer. Le site met également en avant des ressources spirituelles, des articles thématiques, des enseignements et des contenus interactifs permettant aux croyants de grandir dans leur relation avec Dieu. Conçu avec une interface claire et accessible, il offre un espace en ligne propice à la réflexion, à la prière et au partage des valeurs chrétiennes.",
+      "thumbnail": "/assets/sitevideo.png",
+      "videoDemo": "/templates/La_Parole_Qui_change_site.mp4",
+      "features": [
+        "Verset biblique du jour",
+        "Messages et méditations spirituelles",
+        "Lecture biblique par thème",
+        "Design apaisant et inspirant"
+      ],
+      "tech": ["React", "Node.js", "Bible API"],
+      "demoUrl": "https://demo.prowebsa.com/la-parole-qui-change",
+      "available": true
+    },
+    {
+      "id": "template-2",
+      "title": "Application Institutionnelle",
+      "description": "Application mobile moderne et polyvalente conçue comme un modèle professionnel adaptable à différents secteurs tels que l'éducation, la santé, les organisations et les entreprises. Elle permet de diffuser des informations importantes, publier des annonces, gérer un calendrier d'activités, présenter des services et maintenir une communication directe avec les utilisateurs. Le système intègre également des notifications en temps réel, un espace communautaire d'échanges, ainsi que des fonctionnalités interactives facilitant l'engagement et l'accès rapide aux ressources utiles. Ce template constitue une solution digitale flexible et évolutive, idéale pour toute institution souhaitant améliorer sa visibilité et la relation avec son public.",
+      "thumbnail": "/assets/sitevideo1.png",
+      "videoDemo": "/templates/Uespoir.mp4",
+      "features": [
+        "Diffusion d'informations et actualités en temps réel",
+        "Gestion des annonces et du calendrier d'événements",
+        "Système de notifications push personnalisées",
+        "Espace de communication et d'interaction avec les utilisateurs",
+        "Présentation des services et ressources institutionnelles",
+        "Interface responsive adaptée mobile et tablette"
+      ],
+      "tech": ["React Native", "Video API"],
+      "demoUrl": "https://demo.prowebsa.com/uespoir",
+      "available": true
+    }
+  ],
+  "categories": [
+    "Popular",
+    "Web design",
+    "Graphic design",
+    "SEO",
+    "Training",
+    "Marketing",
+    "Consultation",
+    "Network"
+  ],
+  "insights": [
+    {
+      "name": "Alexandra M.",
+      "quote": "Je commence toujours par cartographier les vulnérabilités possibles avant d'écrire une seule ligne de code."
+    },
+    {
+      "name": "James R.",
+      "quote": "Je préfère React et Next.js pour les applications web : rendu rapide, composants réutilisables et expérience fluide."
+    },
+    {
+      "name": "Kevin T.",
+      "quote": "Une bonne interface utilisateur est invisible. Les utilisateurs doivent ressentir le flux sans y penser."
+    },
+    {
+      "name": "Maya L.",
+      "quote": "La cybersécurité n'est pas une configuration ponctuelle. C'est une culture de surveillance et d'adaptation constantes."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Quels services proposez-vous ?",
+      "a": "Nous proposons du développement web, marketing, cybersécurité, réseaux, analytique, consultation, et plus."
+    },
+    {
+      "q": "Comment puis-je commencer ?",
+      "a": "Contactez-nous avec les détails de votre projet et nous vous guiderons à travers les prochaines étapes."
+    },
+    {
+      "q": "Combien coûtera mon projet ?",
+      "a": "Le prix dépend de la portée et du calendrier. Nous fournissons un devis personnalisé après avoir compris vos besoins."
+    }
+  ]
   },
   "careers": {
     "breadcrumb": {

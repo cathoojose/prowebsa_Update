@@ -327,51 +327,102 @@
     ],
     "designProjects": [
       {
-        "title": "Magazine Layout Design",
-        "desc": "Magazine design with an elegant, consistent, and professional layout, designed to provide a pleasant and immersive reading experience. The visual structure is carefully crafted to facilitate content comprehension while highlighting essential information. Each page is thoughtfully balanced between text, images, and white space, creating a visual hierarchy that naturally guides the reader's eye. Typography is meticulously selected to combine readability and aesthetics, while the color palette is harmoniously integrated to reinforce brand identity and editorial mood. Graphic elements such as infographics, pull quotes, and sidebars are strategically placed to capture attention and enrich the narrative without overwhelming it. Whether for lifestyle, cultural, corporate, or specialized magazines, this editorial design approach ensures impactful and memorable visual communication, faithful to the publication's spirit and values."
-      },
-      {
         "title": "3C Restaurant Menu",
         "desc": "Professional restaurant menu design featuring a modern and elegant layout, carefully crafted to enhance visual appeal and readability. The graphic design incorporates a harmonious selection of typography, colors, and visual elements, all optimized to clearly present dishes, reinforce the restaurant's identity, and create an inviting and engaging dining experience. Each menu section is intuitively organized, allowing customers to easily navigate through appetizers, main courses, desserts, and beverages. Custom icons and appetizing descriptions enhance each culinary offering, while strategic spaces are reserved for chef's suggestions, signature dishes, or seasonal promotions. The choice of paper, finishes (matte, gloss, textured), and even format is studied to reflect the restaurant's positioning — whether fine dining, casual bistro, family-friendly, or ethnic cuisine. This menu does more than list dishes: it tells a story, evokes flavors, and invites customers on a culinary journey, becoming a powerful marketing tool that builds customer loyalty and enhances the overall dining experience."
+      },
+      {
+        "title": "Magazine Layout Design",
+        "desc": "Magazine design with an elegant, consistent, and professional layout, designed to provide a pleasant and immersive reading experience. The visual structure is carefully crafted to facilitate content comprehension while highlighting essential information. Each page is thoughtfully balanced between text, images, and white space, creating a visual hierarchy that naturally guides the reader's eye. Typography is meticulously selected to combine readability and aesthetics, while the color palette is harmoniously integrated to reinforce brand identity and editorial mood. Graphic elements such as infographics, pull quotes, and sidebars are strategically placed to capture attention and enrich the narrative without overwhelming it. Whether for lifestyle, cultural, corporate, or specialized magazines, this editorial design approach ensures impactful and memorable visual communication, faithful to the publication's spirit and values."
       }
     ],
+    "projectPopup": {
+      "title": "Project Details",
+      "noImage": "No image available for this project.",
+      "noDescription": "This is the project description.",
+      "technologies": "Technologies",
+      "features": "Features",
+      "visitWebsite": "Visit website",
+      "playStore": "Play Store",
+      "appStore": "App Store",
+      "viewLiveDemo": "View live demo",
+      "videoNotSupported": "Your browser does not support video playback.",
+      "noLink": "Link not available",
+      "designNote": "Graphic design project - No link available"
+    },
     "portfolioItems": [
-       {
+      {
+        "id": "uespoir-web",
         "title": "Université Espoir de Calvary Chapel",
-        "desc": "Université Espoir de Calvary Chapel is a Christian academic institution dedicated to educational excellence and training transformative leaders in Haiti. The institutional website showcases the university's complete academic offerings, including study programs, faculties,educational resources, and student services. The platform facilitates access to information about admissions, online registration, academic calendar, university events, and campus news. Designed with a modern and intuitive interface, the site reflects the institution's Christian values while providing a professional user experience tailored to students, parents, teachers, and academic partners."
+        "desc": "Université Espoir de Calvary Chapel is a Christian academic institution dedicated to educational excellence and training transformative leaders in Haiti. The institutional website showcases the university's complete academic offerings, including study programs, faculties, educational resources, and student services. The platform facilitates access to information about admissions, online registration, academic calendar, university events, and campus news. Designed with a modern and intuitive interface, the site reflects the institution's Christian values while providing a professional user experience tailored to students, parents, teachers, and academic partners.",
+        "tech": ["React", "Node.js"]
       },
       {
+        "id": "lapawoli-web",
         "title": "Lapawoli",
-        "desc": "Lapawoli is a video-based Bible study series created by Pastor Fenel and his team, designed to explore the Scriptures book by book, chapter by chapter, and verse by verse. This systematic and in-depth approach allows believers of all levels to grow in their understanding of the Scriptures, offering clear, faithful, and accessible teachings. Each video is carefully prepared to reveal the historical context, theological significance, and practical application of God's Word in daily life. The app also offers downloadable resources, offline access, personalized reading plans, and daily reminders to encourage constant meditation on the Bible. Whether for personal study or group discussion, Lapawoli becomes an essential spiritual companion for anyone seeking to deepen their relationship with God through His Word."
+        "desc": "Lapawoli is a video-based Bible study series created by Pastor Fenel and his team, designed to explore the Scriptures book by book, chapter by chapter, and verse by verse. This systematic and in-depth approach allows believers of all levels to grow in their understanding of the Scriptures, offering clear, faithful, and accessible teachings. Each video is carefully prepared to reveal the historical context, theological significance, and practical application of God's Word in daily life. The app also offers downloadable resources, offline access, personalized reading plans, and daily reminders to encourage constant meditation on the Bible. Whether for personal study or group discussion, Lapawoli becomes an essential spiritual companion for anyone seeking to deepen their relationship with God through His Word.",
+        "tech": ["React Native", "Node.js", "Video API"]
       },
       {
+        "id": "lpqc-web",
         "title": "La Parole Qui Change",
-        "desc": "La Parole Qui Change is a systematic Bible study that guides users through a complete journey of the Scriptures, from Genesis to Revelation. This unique application pairs French Bible readings (Louis Segond version) with detailed audio commentaries in Haitian Creole, making God's Word deeply accessible and relevant to French and Creole-speaking communities. Each biblical passage is explained with clarity and depth, highlighting spiritual truths, divine promises, and practical teachings that transform lives. The app offers a structured one-year reading plan, offline access to all audio content, personal notes, bookmarks, and advanced search functionality. Perfect for daily personal devotion, group study, or evangelism, La Parole Qui Change helps users root themselves in faith, understand God's redemptive plan, and experience profound transformation through consistent engagement with the unchanging truth of the Holy Scriptures."
+        "desc": "La Parole Qui Change is a systematic Bible study that guides users through a complete journey of the Scriptures, from Genesis to Revelation. This unique application pairs French Bible readings (Louis Segond version) with detailed audio commentaries in Haitian Creole, making God's Word deeply accessible and relevant to French and Creole-speaking communities. Each biblical passage is explained with clarity and depth, highlighting spiritual truths, divine promises, and practical teachings that transform lives. The app offers a structured one-year reading plan, offline access to all audio content, personal notes, bookmarks, and advanced search functionality. Perfect for daily personal devotion, group study, or evangelism, La Parole Qui Change helps users root themselves in faith, understand God's redemptive plan, and experience profound transformation through consistent engagement with the unchanging truth of the Holy Scriptures.",
+        "tech": ["React", "Node.js", "Audio API"]
+      },
+      {
+        "id": "miceva-web",
+        "title": "MICEVA ",
+        "desc": "Founded in 1978 in Puits-Salé, MICEVA is a Christian mission dedicated to proclaiming the Gospel, training disciples, and sending workers for the Kingdom of God. Having faced challenges and seasons of growth, MICEVA remains faithful to its calling: training servants, building families, transforming communities, and glorifying God in all its works.",
+        "tech": ["React", "Node.js"]
+      },
+      {
+        "id": "graceinvite-web",
+        "title": "GraceInvite",
+        "desc": "GraceInvite is a private Christian platform dedicated to believing Haitians seeking a serious relationship leading to marriage. This is not a casual dating app but a space specifically designed for intentional relationships. To maintain community integrity, access is strictly by invitation only.",
+        "tech": ["React", "Node.js"]
+      },
+      {
+        "id": "cmp-web",
+        "title": "CMP - Centre Universitaire de Management et de Productivité",
+        "desc": "Founded in 1985 as a project, the Centre Universitaire de Management et de Productivité (CMP) became a higher education institution in 1997 and was recognized by the Ministry of National Education and Professional Training (MENFP) on March 17, 2006. Managed by COGEFOSA, CMP's mission is to actively contribute to improving the living conditions of Haitians and fostering the personal development and advancement of trained professionals.",
+        "tech": ["React"]
       }
     ],
     "portfolioItemsMobile": [
       {
+        "id": "akademix-mobile",
         "title": "Akademix",
         "desc": "Akademix is an educational learning platform that delivers video courses organized by categories and subjects, with content streamed from YouTube playlists. Users can watch instructional videos, take quizzes after each lesson to test their knowledge, and track their learning progress including completed videos, quiz scores, and watch time. The app supports multiple languages (French, Haitian Creole, English, Spanish) and includes an admin panel for managing courses, subjects, and users. Users can access their personalized learning dashboard to view in-progress and completed courses, making it a complete mobile learning management system for structured educational content.",
+        "tech": ["React Native", "Node.js", "Expo"],
         "role": "Mobile Application"
       },
       {
+        "id": "lapawoli-mobile",
         "title": "Lapawoli App",
-        "desc": "Lapawoli is a video-based Bible study series created by Pastor Fenel and his team, designed to explore the Bible book by book, chapter by chapter, and verse by verse. This systematic and in-depth approach allows believers of all levels to grow in their understanding of Scripture by providing clear, faithful, and accessible teachings. Each video is carefully prepared to reveal the historical context, theological meaning, and practical application of God’s Word in everyday life.",  
+        "desc": "Lapawoli is a video-based Bible study series created by Pastor Fenel and his team, designed to explore the Bible book by book, chapter by chapter, and verse by verse. This systematic and in-depth approach allows believers of all levels to grow in their understanding of Scripture by providing clear, faithful, and accessible teachings. Each video is carefully prepared to reveal the historical context, theological meaning, and practical application of God's Word in everyday life.",
+        "tech": ["React Native", "Node.js", "Video API"],
         "role": "Mobile Application"
       },
       {
+        "id": "lpqc-mobile",
         "title": "La Parole Qui Change",
         "desc": "La Parole Qui Change is a systematic Bible study program that guides users through a complete journey of the Scriptures, from Genesis to Revelation. This unique application combines Bible reading in French (Louis Segond version) with detailed audio commentaries in Haitian Creole, making the Word of God deeply accessible and relevant for French- and Creole-speaking communities. Each biblical passage is explained with clarity and depth, highlighting spiritual truths, divine promises, and practical teachings that transform lives.",
+        "tech": ["React Native", "Node.js", "Audio API"],
         "role": "Mobile Application"
+      },
+      {
+        "id": "graceinvite-mobile",
+        "title": "GraceInvite",
+        "desc": "The GraceInvite mobile app allows members of the Haitian Christian community to connect, interact, and build serious relationships leading to marriage. Access is strictly by invitation to maintain a safe and respectful environment. The app offers private messaging features, detailed profiles, and matchmaking tools based on shared values and beliefs.",
+        "tech": ["React Native", "Node.js", "Expo"],
+        "role": "Dating Mobile Application"
       }
     ],
     "templates": [
       {
         "id": "template-1",
-        "title":"Connected Church Application",
+        "title": "Connected Church Application",
         "description": "A modern and inspiring Christian showcase website dedicated to spreading the Word of God and strengthening visitors' faith. The platform features a carefully selected daily Bible verse, in-depth scriptural meditations, and uplifting messages designed to encourage, comfort, and inspire believers. The website also highlights spiritual resources, thematic articles, teachings, and interactive content that help users grow in their relationship with God. Designed with a clean and accessible interface, it provides an online space that fosters reflection, prayer, and the sharing of Christian values.",
-        "thumbnail":  "/assets/sitevideo.png",
+        "thumbnail": "/assets/sitevideo.png",
         "videoDemo": "/templates/La_Parole_Qui_change_site.mp4",
         "features": [
           "Daily Bible verse",
@@ -380,7 +431,7 @@
           "Calming and inspiring design",
           "Share verses on social media"
         ],
-        "tech": ["React", "Node.js", "Material-UI", "Bible API"],
+        "tech": ["React", "Node.js", "Bible API"],
         "demoUrl": "https://demo.prowebsa.com/la-parole-qui-change",
         "available": true
       },
@@ -388,17 +439,17 @@
         "id": "template-2",
         "title": "Institutional Application",
         "description": "A modern and versatile mobile application designed as a professional template adaptable to various sectors such as education, healthcare, organizations, and businesses. It enables institutions to share important information, publish announcements, manage activity schedules, present services, and maintain direct communication with users. The system also includes real-time notifications, a community interaction space, and interactive features that facilitate engagement and quick access to useful resources. This template provides a flexible and scalable digital solution, ideal for any institution seeking to improve its visibility and connection with its audience.",
-        "thumbnail":"/assets/sitevideo1.png",
+        "thumbnail": "/assets/sitevideo1.png",
         "videoDemo": "/templates/Uespoir.mp4",
-        "features_en": [
-        "Real-time information and news updates",
-        "Announcements and event calendar management",
-        "Personalized push notification system",
-        "User communication and interaction space",
-        "Institutional services and resources showcase",
-        "Responsive interface optimized for mobile and tablet"
-      ],
-        "tech": ["React Native", "Firebase", "Stripe", "Video Streaming API"],
+        "features": [
+          "Real-time information and news updates",
+          "Announcements and event calendar management",
+          "Personalized push notification system",
+          "User communication and interaction space",
+          "Institutional services and resources showcase",
+          "Responsive interface optimized for mobile and tablet"
+        ],
+        "tech": ["React Native", "Node.js", "Video API"],
         "demoUrl": "https://demo.prowebsa.com/uespoir",
         "available": true
       }

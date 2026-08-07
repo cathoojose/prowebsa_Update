@@ -34,6 +34,8 @@ import PictureInPictureIcon from "@mui/icons-material/PictureInPicture";
 import PictureInPictureAltIcon from "@mui/icons-material/PictureInPictureAlt";
 import DownloadIcon from "@mui/icons-material/Download";
 import ErrorOutlineIcon from "@mui/icons-material/ErrorOutline";
+import ArrowBackIosNewIcon from "@mui/icons-material/ArrowBackIosNew";
+import ArrowForwardIosIcon from "@mui/icons-material/ArrowForwardIos";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
@@ -53,14 +55,72 @@ export default function ProjectPopup({ open, onClose, project }) {
 
   if (!project) return null;
 
+  // Configuration du slider SANS dots, AVEC flèches personnalisées
   const settings = {
-    dots: true,
+    dots: false, // Désactive les dots
     infinite: false,
     speed: 500,
     slidesToShow: 1,
     slidesToScroll: 1,
     arrows: true,
+    prevArrow: <CustomPrevArrow />,
+    nextArrow: <CustomNextArrow />,
   };
+
+  // Composants pour les flèches personnalisées
+  function CustomPrevArrow(props) {
+    const { onClick } = props;
+    return (
+      <IconButton
+        onClick={onClick}
+        sx={{
+          position: "absolute",
+          left: "10px",
+          top: "50%",
+          transform: "translateY(-50%)",
+          zIndex: 2,
+          backgroundColor: "rgba(0,0,0,0.6)",
+          color: "white",
+          "&:hover": {
+            backgroundColor: "rgba(0,0,0,0.8)",
+          },
+          "&.slick-disabled": {
+            opacity: 0.3,
+            cursor: "not-allowed",
+          },
+        }}
+      >
+        <ArrowBackIosNewIcon />
+      </IconButton>
+    );
+  }
+
+  function CustomNextArrow(props) {
+    const { onClick } = props;
+    return (
+      <IconButton
+        onClick={onClick}
+        sx={{
+          position: "absolute",
+          right: "10px",
+          top: "50%",
+          transform: "translateY(-50%)",
+          zIndex: 2,
+          backgroundColor: "rgba(0,0,0,0.6)",
+          color: "white",
+          "&:hover": {
+            backgroundColor: "rgba(0,0,0,0.8)",
+          },
+          "&.slick-disabled": {
+            opacity: 0.3,
+            cursor: "not-allowed",
+          },
+        }}
+      >
+        <ArrowForwardIosIcon />
+      </IconButton>
+    );
+  }
 
   // Extract project data
   const title = project.title || "";
@@ -338,7 +398,7 @@ export default function ProjectPopup({ open, onClose, project }) {
                             onClick={handlePlayPause}
                             onTimeUpdate={handleTimeUpdate}
                             onLoadedMetadata={(e) => {
-                              console.log("✅ Vidéo chargée avec succès");
+                              console.log(" Vidéo chargée avec succès");
                               setDuration(e.target.duration || 0);
                               setIsLoading(false);
                               setVideoError(false);
@@ -732,15 +792,160 @@ export default function ProjectPopup({ open, onClose, project }) {
               </Grid>
             </Grid>
           ) : images.length > 0 ? (
-            images.length > 1 ? (
-              // PLUSIEURS IMAGES
-              <Slider {...settings}>
-                {/* Première slide avec infos complètes */}
-                <Box sx={{ p: 1 }}>
+            <Box sx={{ position: "relative" }}>
+              {images.length > 1 ? (
+                // PLUSIEURS IMAGES - AVEC FLÈCHES
+                <Slider {...settings}>
+                  {/* Première slide avec infos complètes */}
+                  <div>
+                    <Box sx={{ p: 1 }}>
+                      <Box
+                        component="img"
+                        src={images[0]}
+                        alt="banner"
+                        sx={{
+                          width: "100%",
+                          height: "auto",
+                          maxHeight: "400px",
+                          borderRadius: 2,
+                          objectFit: "cover",
+                          mb: 2,
+                        }}
+                      />
+                      <Typography
+                        variant="body1"
+                        sx={{ color: "text.secondary", mb: 2 }}
+                      >
+                        {description}
+                      </Typography>
+                      {tech.length > 0 && (
+                        <Box sx={{ mb: 2 }}>
+                          <Typography
+                            variant="caption"
+                            color="text.secondary"
+                            sx={{
+                              fontWeight: 600,
+                              textTransform: "uppercase",
+                              letterSpacing: 1,
+                            }}
+                          >
+                            Technologies
+                          </Typography>
+                          <Box
+                            sx={{
+                              display: "flex",
+                              gap: 0.75,
+                              flexWrap: "wrap",
+                              mt: 1,
+                            }}
+                          >
+                            {tech.map((t, idx) => (
+                              <Chip
+                                key={idx}
+                                label={t}
+                                size="small"
+                                variant="outlined"
+                                sx={{ fontSize: "0.75rem" }}
+                              />
+                            ))}
+                          </Box>
+                        </Box>
+                      )}
+                      {/* Action Buttons */}
+                      <Stack
+                        direction="row"
+                        spacing={1}
+                        flexWrap="wrap"
+                        sx={{ gap: 1 }}
+                      >
+                        {hasWeb && (
+                          <Button
+                            size="small"
+                            startIcon={<LanguageIcon />}
+                            endIcon={<LaunchIcon />}
+                            href={links.web}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            variant="contained"
+                            sx={{
+                              bgcolor: "#1976d2",
+                              "&:hover": { bgcolor: "#1565c0" },
+                            }}
+                          >
+                            Visiter le site
+                          </Button>
+                        )}
+                        {hasPlayStore && (
+                          <Button
+                            size="small"
+                            startIcon={<ShopIcon />}
+                            href={links.playStore}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            variant="contained"
+                            sx={{
+                              bgcolor: "#ff5600",
+                              "&:hover": { bgcolor: "#e39066" },
+                            }}
+                          >
+                            Play Store
+                          </Button>
+                        )}
+                        {hasAppStore && (
+                          <Button
+                            size="small"
+                            startIcon={<AppleIcon />}
+                            href={links.appStore}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            variant="contained"
+                            sx={{
+                              bgcolor: "#000000",
+                              "&:hover": { bgcolor: "#333333" },
+                            }}
+                          >
+                            App Store
+                          </Button>
+                        )}
+                        {!hasWeb && !hasPlayStore && !hasAppStore && (
+                          <Typography
+                            variant="body2"
+                            color="text.secondary"
+                            sx={{ fontStyle: "italic", mt: 1 }}
+                          >
+                          </Typography>
+                        )}
+                      </Stack>
+                    </Box>
+                  </div>
+
+                  {/* Slides suivantes — images seulement */}
+                  {images.slice(1).map((img, idx) => (
+                    <div key={idx}>
+                      <Box sx={{ p: 1 }}>
+                        <Box
+                          component="img"
+                          src={img}
+                          alt={`detail-${idx}`}
+                          sx={{
+                            width: "100%",
+                            height: "auto",
+                            maxHeight: "400px",
+                            borderRadius: 2,
+                            objectFit: "cover",
+                          }}
+                        />
+                      </Box>
+                    </div>
+                  ))}
+                </Slider>
+              ) : (
+                // UNE SEULE IMAGE
+                <Box>
                   <Box
                     component="img"
                     src={images[0]}
-                    alt="banner"
+                    alt={title}
                     sx={{
                       width: "100%",
                       height: "auto",
@@ -789,151 +994,9 @@ export default function ProjectPopup({ open, onClose, project }) {
                       </Box>
                     </Box>
                   )}
-                  {/* Action Buttons */}
-                  <Stack
-                    direction="row"
-                    spacing={1}
-                    flexWrap="wrap"
-                    sx={{ gap: 1 }}
-                  >
-                    {hasWeb && (
-                      <Button
-                        size="small"
-                        startIcon={<LanguageIcon />}
-                        endIcon={<LaunchIcon />}
-                        href={links.web}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        variant="contained"
-                        sx={{
-                          bgcolor: "#1976d2",
-                          "&:hover": { bgcolor: "#1565c0" },
-                        }}
-                      >
-                        Visiter le site
-                      </Button>
-                    )}
-                    {hasPlayStore && (
-                      <Button
-                        size="small"
-                        startIcon={<ShopIcon />}
-                        href={links.playStore}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        variant="contained"
-                        sx={{
-                          bgcolor: "#ff5600",
-                          "&:hover": { bgcolor: "#e39066" },
-                        }}
-                      >
-                        Play Store
-                      </Button>
-                    )}
-                    {hasAppStore && (
-                      <Button
-                        size="small"
-                        startIcon={<AppleIcon />}
-                        href={links.appStore}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        variant="contained"
-                        sx={{
-                          bgcolor: "#000000",
-                          "&:hover": { bgcolor: "#333333" },
-                        }}
-                      >
-                        App Store
-                      </Button>
-                    )}
-                    {!hasWeb && !hasPlayStore && !hasAppStore && (
-                      <Typography
-                        variant="body2"
-                        color="text.secondary"
-                        sx={{ fontStyle: "italic", mt: 1 }}
-                      >
-                        {isDesign
-                          ? "Design réalisé avec les outils Adobe Creative Suite"
-                          : ""}
-                      </Typography>
-                    )}
-                  </Stack>
                 </Box>
-
-                {/* Slides suivantes — images seulement */}
-                {images.slice(1).map((img, idx) => (
-                  <Box key={idx} sx={{ p: 1 }}>
-                    <Box
-                      component="img"
-                      src={img}
-                      alt={`detail-${idx}`}
-                      sx={{
-                        width: "100%",
-                        height: "auto",
-                        maxHeight: "400px",
-                        borderRadius: 2,
-                        objectFit: "cover",
-                      }}
-                    />
-                  </Box>
-                ))}
-              </Slider>
-            ) : (
-              // UNE SEULE IMAGE
-              <Box>
-                <Box
-                  component="img"
-                  src={images[0]}
-                  alt={title}
-                  sx={{
-                    width: "100%",
-                    height: "auto",
-                    maxHeight: "400px",
-                    borderRadius: 2,
-                    objectFit: "cover",
-                    mb: 2,
-                  }}
-                />
-                <Typography
-                  variant="body1"
-                  sx={{ color: "text.secondary", mb: 2 }}
-                >
-                  {description}
-                </Typography>
-                {tech.length > 0 && (
-                  <Box sx={{ mb: 2 }}>
-                    <Typography
-                      variant="caption"
-                      color="text.secondary"
-                      sx={{
-                        fontWeight: 600,
-                        textTransform: "uppercase",
-                        letterSpacing: 1,
-                      }}
-                    >
-                      Technologies
-                    </Typography>
-                    <Box
-                      sx={{
-                        display: "flex",
-                        gap: 0.75,
-                        flexWrap: "wrap",
-                        mt: 1,
-                      }}
-                    >
-                      {tech.map((t, idx) => (
-                        <Chip
-                          key={idx}
-                          label={t}
-                          size="small"
-                          variant="outlined"
-                          sx={{ fontSize: "0.75rem" }}
-                        />
-                      ))}
-                    </Box>
-                  </Box>
-                )}
-              </Box>
-            )
+              )}
+            </Box>
           ) : (
             <Typography
               variant="body1"
